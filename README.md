@@ -25,13 +25,32 @@ The objective is to evaluate sales performance, profitability, delivery efficien
 
 ## Project Workflow
 
-1. Dataset collection and inspection
-2. Data cleaning and preprocessing using Python
-3. Data loading into MySQL
-4. Data validation and quality checks
-5. SQL-based business analysis
-6. Power BI data modeling and visualization
-7. Business insights and recommendations
+
+## Project Architecture
+
+```mermaid
+flowchart TD
+    A["DataCo Supply Chain Dataset<br/>Raw CSV"] 
+    --> B["Python Data Processing"]
+
+    B --> C["Data Cleaning<br/>data_cleaning.py"]
+    C --> D["Data Quality Checks<br/>data_quality.py"]
+    D --> E["ELT Pipeline<br/>ELT.py"]
+
+    E --> F[("MySQL Database<br/>supply_chain_db")]
+
+    F --> G["SQL Analysis & KPI Generation"]
+    G --> H["Python Analysis & Export"]
+
+    H --> I["Power BI Dashboard<br/>4 Report Pages"]
+
+    I --> J["Business Insights<br/>Sales · Profitability · Region · Shipping"]
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style F fill:#dcfce7,stroke:#16a34a,color:#14532d
+    style I fill:#fef3c7,stroke:#d97706,color:#78350f
+    style J fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+```
 
 ## Key Performance Indicators
 
