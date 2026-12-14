@@ -74,14 +74,19 @@ The objective is to evaluate sales performance, profitability, delivery efficien
 - First Class and Second Class show significantly higher late delivery rates than Standard Class.
 - Actual shipping days should be compared with scheduled shipping days when evaluating delivery delays.
 
-## Power BI Dashboard
+### Dashboard Screenshots
 
-The report includes these main dashboard sections:
+#### 1. Executive Overview
+![Executive Overview](reports/dashboard_screenshots/Executive_Overview.png)
 
-1. Executive Overview
-2. Sales & Profitability
-3. Regional Performance
-4. Shipping Performance
+#### 2. Sales & Profitability
+![Sales & Profitability](reports/dashboard_screenshots/Sales_Profitability.png)
+
+#### 3. Regional Performance
+![Regional Performance](reports/dashboard_screenshots/Regional_Performance.png)
+
+#### 4. Shipping Performance
+![Shipping Performance](reports/dashboard_screenshots/Shipping_Performance.png)
 
 ## Important Data Observation
 
